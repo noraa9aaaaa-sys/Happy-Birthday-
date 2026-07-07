@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="starsCanvas"></canvas>
+
+    <!-- Scene Container -->
+    <div id="content" class="content">
+        
+        <!-- Scene 1 -->
+        <div id="scene1" class="scene active">
+            <div class="text-center">
+                <p id="sparkText" class="quote"></p>
+                <p id="findText" class="quote"></p>
+            </div>
+        </div>
+
+        <!-- Scene 2 -->
+        <div id="scene2" class="scene">
+            <div class="star-container">
+                <div id="chosenStar" class="chosen-star">✦</div>
+            </div>
+            <div class="hint">Click on the star, silly!</div>
+        </div>
+
+        <!-- Scene 3 -->
+        <div id="scene3" class="scene">
+            <div class="birth-container">
+                <h1 id="date2007" class="big-date">July 8, 2007</h1>
+                <p id="boyText" class="story-text"></p>
+                <div id="ageCounter" class="age-counter"></div>
+            </div>
+        </div>
+
+        <!-- Scene 4 -->
+        <div id="scene4" class="scene">
+            <h2 class="chapter-title">Becoming You</h2>
+            <div class="chapters">
+                <div class="chapter">
+                    <span class="emoji">⚽</span>
+                    <p>Somewhere along the way,<br>football became more than just a game.</p>
+                </div>
+                <div class="chapter">
+                    <span class="emoji">🧠</span>
+                    <p>Questions became more interesting<br>than answers.</p>
+                </div>
+                <div class="chapter">
+                    <span class="emoji">📚</span>
+                    <p>History turned into stories.</p>
+                </div>
+                <div class="chapter">
+                    <span class="emoji">🤍</span>
+                    <p>You learned that understanding people<br>is just as fascinating<br>as understanding the world.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scene 5 -->
+        <div id="scene5" class="scene">
+            <div class="coincidence-container">
+                <p id="maybeText" class="quote"></p>
+                <div class="stars-line">
+                    <div id="star1" class="distant-star">✦</div>
+                    <div id="connectionLine" class="connection-line"></div>
+                    <div id="star2" class="distant-star">✦</div>
+                </div>
+                <p id="date2026" class="big-date"></p>
+            </div>
+        </div>
+
+        <!-- Scene 6 -->
+        <div id="scene6" class="scene">
+            <div class="heart-messages">
+                <p id="sinceText" class="quote"></p>
+                <div id="messages" class="messages"></div>
+                <p id="thankYou" class="thank-you"></p>
+            </div>
+        </div>
+
+        <!-- Final -->
+        <div id="final" class="scene">
+            <div class="final-content">
+                <div class="stars-final"></div>
+                <p class="final-text">Jag älskar dig.</p>
+                <div class="heart">❤️</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Easter egg messages -->
+    <div id="easterBlub" class="easter">blub 🐠</div>
+    <div id="easterZaebalas" class="easter">zaebalsya? 😭</div>
+    <div id="easterDude" class="easter">dude...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
